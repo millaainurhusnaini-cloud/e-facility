@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Pinjam — E-Facility UNPAM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Universitas Pamulang • Formulir Peminjaman Fasilitas</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img
+          src="assets/logo-kampus.png"
+          alt="Logo UNPAM"
+          class="brand-logo"
+          onerror="this.style.display='none';"
+        />
+        <div class="brand-text">
+          <strong>E-FACILITY</strong>
+          <small>UNIVERSITAS PAMULANG</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="pinjam.html" class="active">Form Pinjam</a>
+        <a href="status.html">Status</a>
+      </nav>
+
+      <a href="status.html" class="btn btn-gold btn-sm">Cek Status &rarr;</a>
+    </div>
+  </header>
+
+  <main id="form-section" class="section section-soft">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">FORMULIR PEMINJAMAN</span>
+          <h2>Formulir Peminjaman Fasilitas</h2>
+          <p>Lengkapi Nama, NIM, Kelas, Tanggal, Waktu, dan Keterangan tentang fasilitas kampus.</p>
+        </div>
+        <div class="action-row">
+          <button type="button" id="btn-demo-fill" class="btn btn-outline btn-sm">Isi Contoh</button>
+          <a href="status.html" class="btn btn-navy btn-sm">Lihat Status</a>
+        </div>
+      </div>
+
+      <form id="booking-form" class="box form-box" novalidate>
+        <div class="row-2">
+          <div class="field">
+            <label for="input-nama">Nama *</label>
+            <input type="text" id="input-nama" placeholder="Nama lengkap peminjam" required />
+          </div>
+          <div class="field">
+            <label for="input-nim">NIM *</label>
+            <input type="text" id="input-nim" placeholder="Contoh: 241091700650" required />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="input-kelas">Kelas *</label>
+            <input type="text" id="input-kelas" placeholder="Contoh: 05SIFE002" required />
+          </div>
+          <div class="field">
+            <label for="select-fasilitas">Fasilitas Kampus *</label>
+            <select id="select-fasilitas" required>
+              <option value="">-- Pilih Fasilitas --</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row-3">
+          <div class="field">
+            <label for="input-jumlah">Jumlah Dipinjam *</label>
+            <input type="number" id="input-jumlah" min="1" value="1" required />
+          </div>
+          <div class="field">
+            <label for="input-tanggal">Tanggal *</label>
+            <input type="date" id="input-tanggal" required />
+          </div>
+          <div class="field">
+            <label for="input-waktu">Waktu *</label>
+            <input type="time" id="input-waktu" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="input-keterangan">Keterangan tentang Fasilitas Kampus *</label>
+          <textarea
+            id="input-keterangan"
+            rows="3"
+            placeholder="Tuliskan keterangan fasilitas kampus yang dibutuhkan dan keperluan peminjaman..."
+            required
+          ></textarea>
+        </div>
+
+        <div id="form-alert" class="alert hidden" role="alert"></div>
+
+        <button type="submit" class="btn btn-navy btn-full">Ajukan Peminjaman</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Modal Bukti Peminjaman -->
+  <div id="receipt-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <span class="badge badge-ok">Berhasil Dicatat</span>
+        <button type="button" id="close-modal" class="modal-x" aria-label="Tutup">&times;</button>
+      </div>
+      <h3>Bukti Peminjaman E-Facility UNPAM</h3>
+      <div id="receipt-content" class="receipt-box"></div>
+      <div class="modal-foot">
+        <button type="button" id="copy-receipt-btn" class="btn btn-outline btn-sm">Salin</button>
+        <a href="status.html" class="btn btn-navy btn-sm">Lihat Status</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="uni-footer">
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 E-Facility UNPAM — UAS Pemrograman Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

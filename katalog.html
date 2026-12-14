@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog — E-Facility UNPAM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Universitas Pamulang • Katalog Fasilitas Kampus</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img
+          src="assets/logo-kampus.png"
+          alt="Logo UNPAM"
+          class="brand-logo"
+          onerror="this.style.display='none';"
+        />
+        <div class="brand-text">
+          <strong>E-FACILITY</strong>
+          <small>UNIVERSITAS PAMULANG</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html" class="active">Katalog</a>
+        <a href="pinjam.html">Form Pinjam</a>
+        <a href="status.html">Status</a>
+      </nav>
+
+      <a href="pinjam.html" class="btn btn-gold btn-sm">Form Pinjam &rarr;</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">KATALOG FASILITAS</span>
+          <h2>Daftar Fasilitas Kampus UNPAM</h2>
+          <p>Isi nama peminjam dan jumlah unit pada kartu fasilitas, lalu klik Pinjam untuk langsung mengisi formulir.</p>
+        </div>
+
+        <div class="filter-bar">
+          <input type="text" id="search-input" class="input-field" placeholder="Cari fasilitas..." />
+          <button type="button" class="chip active" data-filter="all">Semua</button>
+          <button type="button" class="chip" data-filter="tersedia">Tersedia</button>
+          <button type="button" class="chip" data-filter="dipinjam">Dipinjam</button>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="grid-3"></div>
+    </div>
+  </main>
+
+  <footer class="uni-footer">
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 E-Facility UNPAM — UAS Pemrograman Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

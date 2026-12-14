@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda — E-Facility UNPAM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Universitas Pamulang • Layanan Peminjaman Fasilitas Kampus</span>
+    </div>
+  </div>
+
+  <!-- Navbar Putih + Logo Kampus -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img
+          src="assets/logo-kampus.png"
+          alt="Logo UNPAM"
+          class="brand-logo"
+          onerror="this.style.display='none';"
+        />
+        <div class="brand-text">
+          <strong>E-FACILITY</strong>
+          <small>UNIVERSITAS PAMULANG</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html" class="active">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="pinjam.html">Form Pinjam</a>
+        <a href="status.html">Status</a>
+      </nav>
+
+      <a href="pinjam.html" class="btn btn-gold btn-sm">Pinjam Sekarang &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 2 Kolom + Deskripsi Singkat + Foto Gedung -->
+    <section class="hero-portal">
+      <div class="container hero-portal-grid">
+        <div class="hero-left">
+          <span class="hero-kicker">SISTEM PENUNJANG FASILITAS KAMPUS</span>
+          <h1>Peminjaman Fasilitas Kampus UNPAM.</h1>
+          <p class="hero-desc">
+            <strong>E-Facility</strong> memudahkan mahasiswa mengecek status ketersediaan dan mengajukan peminjaman <strong>Lab Komputer</strong>, <strong>Ruang Diskusi</strong>, dan <strong>Proyektor</strong> secara terstruktur dan terjadwal.
+          </p>
+          <div class="hero-btns">
+            <a href="pinjam.html" class="btn btn-navy">Isi Form Peminjaman &rarr;</a>
+            <a href="katalog.html" class="btn btn-outline">Buka Katalog Fasilitas</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-photo-card">
+            <img
+              src="assets/gedung-unpam.jpg"
+              alt="Gedung Kampus UNPAM"
+              onerror="this.style.display='none';"
+            />
+            <div class="hero-photo-caption">
+              <strong>Fasilitas Terpadu UNPAM</strong>
+              <span>Lab Komputer • Ruang Diskusi • Proyektor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Baris Keunggulan -->
+    <section class="highlights-bar">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="hl-icon">01</span>
+          <div>
+            <h4>Cek Ketersediaan</h4>
+            <p>Status Tersedia atau Dipinjam terpantau langsung.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="hl-icon gold">02</span>
+          <div>
+            <h4>Pengajuan Terstruktur</h4>
+            <p>Isi data mahasiswa, jadwal, dan keperluan dengan rapi.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="hl-icon">03</span>
+          <div>
+            <h4>Validasi Bentrok</h4>
+            <p>Mencegah peminjaman ganda pada jadwal yang sama.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="hl-icon gold">04</span>
+          <div>
+            <h4>Status Real-Time</h4>
+            <p>Pantau peminjaman aktif dan pengembalian unit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strip Statistik Navy -->
+    <section class="navy-stats">
+      <div class="container navy-stats-grid">
+        <div class="navy-stat-item">
+          <strong id="stat-jenis">3</strong>
+          <span>Jenis Fasilitas Kampus</span>
+        </div>
+        <div class="navy-stat-item">
+          <strong id="stat-tersedia">7</strong>
+          <span>Unit / Ruang Tersedia</span>
+        </div>
+        <div class="navy-stat-item">
+          <strong id="stat-dipinjam">0</strong>
+          <span>Sedang Dipinjam</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan Fasilitas -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">LAYANAN UTAMA</span>
+            <h2>Fasilitas yang Tersedia untuk Mahasiswa</h2>
+            <p>Pilih menu navigasi di atas atau klik tombol di bawah untuk melihat katalog dan mengisi formulir.</p>
+          </div>
+          <a href="katalog.html" class="btn btn-outline btn-sm">Lihat Semua di Katalog &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="box card-item">
+            <div>
+              <div class="card-top">
+                <span class="badge badge-ok">Ruangan</span>
+              </div>
+              <h3>Lab Komputer</h3>
+              <p>Fasilitas laboratorium komputer kampus untuk kegiatan praktikum, pemrograman, dan ujian.</p>
+              <div class="meta-note">Kapasitas 40 PC • Kampus UNPAM</div>
+            </div>
+            <a href="katalog.html" class="btn btn-navy btn-sm btn-full">Cek Ketersediaan</a>
+          </article>
+
+          <article class="box card-item">
+            <div>
+              <div class="card-top">
+                <span class="badge badge-ok">Ruangan</span>
+              </div>
+              <h3>Ruang Diskusi</h3>
+              <p>Ruangan diskusi kelompok dan rapat kegiatan mahasiswa dengan suasana kondusif.</p>
+              <div class="meta-note">Kapasitas 12 Orang • Kampus UNPAM</div>
+            </div>
+            <a href="katalog.html" class="btn btn-navy btn-sm btn-full">Cek Ketersediaan</a>
+          </article>
+
+          <article class="box card-item">
+            <div>
+              <div class="card-top">
+                <span class="badge badge-ok">Perangkat</span>
+              </div>
+              <h3>Proyektor</h3>
+              <p>Perangkat proyektor pendukung presentasi perkuliahan, seminar, dan diskusi kelas.</p>
+              <div class="meta-note">5 Unit Tersedia • Sarpras UNPAM</div>
+            </div>
+            <a href="katalog.html" class="btn btn-navy btn-sm btn-full">Cek Ketersediaan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Navy Berkolom -->
+  <footer class="uni-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-text light">
+          <strong>E-FACILITY</strong>
+          <small>UNIVERSITAS PAMULANG</small>
+        </div>
+        <p class="footer-about">Website interaktif penunjang fasilitas kampus UNPAM untuk pengelolaan dan peminjaman sarana akademik.</p>
+      </div>
+      <div>
+        <h4>Menu Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog.html">Katalog Fasilitas</a></li>
+          <li><a href="pinjam.html">Form Peminjaman</a></li>
+          <li><a href="status.html">Status Peminjaman</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Fasilitas</h4>
+        <ul>
+          <li><a href="katalog.html">Lab Komputer</a></li>
+          <li><a href="katalog.html">Ruang Diskusi</a></li>
+          <li><a href="katalog.html">Proyektor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kampus</h4>
+        <ul>
+          <li>Universitas Pamulang</li>
+          <li>Layanan Sarana &amp; Prasarana</li>
+          <li>Jam Operasional: 07.30 – 21.00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 E-Facility UNPAM — UAS Pemrograman Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
